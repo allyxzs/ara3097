@@ -1,0 +1,12 @@
+# ARA 3097 — Imaginary Cartographer · local-first, no build artifacts
+.DS_Store
+Thumbs.db
+node_modules/
+*.log
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+*.swp
+*~
